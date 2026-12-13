@@ -1,0 +1,16 @@
+{
+  "name": "tod-mall-viewer",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "data": "python ../tools/build_floors.py",
+    "build": "esbuild src/main.js --bundle --minify --format=iife --target=chrome100 --outfile=../dist/app.js && node scripts/copy-data.js",
+    "dev": "esbuild src/main.js --bundle --format=iife --outfile=../dist/app.js --watch"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  }
+}

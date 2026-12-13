@@ -1,0 +1,24 @@
+# 依赖（npm install 恢复）
+node_modules/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 数据流水线中间产物（可由 tools/build_floors.py 重新生成）
+[0-9]_*.txt
+[0-9]_*.log
+convert_report.json
+shops_only_verification.json
+zones_mapping.csv
+mapping/
+*_shops_only_preview.png
+*.svg.2*_*_*.svg
+
+# 临时文件
+webbridge-req-*.json
+*.log
+
+# 系统文件
+Thumbs.db
+.DS_Store

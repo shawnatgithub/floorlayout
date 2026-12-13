@@ -1,0 +1,3 @@
+{
+ "_comment": "候选对齐值（未确认，不会自动生效；构建时写入 MALL_DATA.candidates 供校准模式预填）。B1 已由 Baseline+扶梯、L5 已由圆形扶梯洞口与 L4 自动对齐，目前无候选项。旧 L5 候选 (9.235, 27.466, rot 0.7°) 已作废：墙线方向表明 L5 无旋转。公式: world = R(rot)·scale·local + (dx, dy)。"
+}
